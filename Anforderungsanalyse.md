@@ -19,17 +19,17 @@
      - Die App sollte die Möglichkeit bieten, sowohl einzelne Pflanzenarten als auch Kombinationen mehrerer Pflanzenarten zu berücksichtigen.
      - Die berechneten Ergebnisse müssen klar und verständlich präsentiert werden.
 
-3.** Funktionale Anforderungen:**
+3.**Funktionale Anforderungen:**
 
-     - Eingabe der Aussaatfläche in Quadratmetern.
-     - Auswahl der gewünschten Pflanzenart(en).
-     - Erfassung von CO2-Emissionsdaten.
-     - Berechnung der benötigten Saatgutmenge.
-     - Ermittlung des Aussaatzeitpunkts.
-     - Berechnung der Vegetationszeit.
-     - Bestimmung des Gesamtzeitraums der Blühstreifen.
-     - Berechnung der Bienenernährung in Quadratmetern pro Tag und während der Vegetationszeit.
-     - Anzeige des positiven CO2-Beitrags zum Stadtklima.
+    - Eingabe der Aussaatfläche in Quadratmetern.
+    - Auswahl der gewünschten Pflanzenart(en).
+    - Erfassung von CO2-Emissionsdaten.
+    - Berechnung der benötigten Saatgutmenge.
+    - Ermittlung des Aussaatzeitpunkts.
+    - Berechnung der Vegetationszeit.
+    - Bestimmung des Gesamtzeitraums der Blühstreifen.
+    - Berechnung der Bienenernährung in Quadratmetern pro Tag und während der Vegetationszeit.
+    - Anzeige des positiven CO2-Beitrags zum Stadtklima.
 
 
 4. **Nicht-funktionale Anforderungen:**
@@ -48,5 +48,5 @@
      - Implementierung einer benutzerfreundlichen Oberfläche für die Dateneingabe.
      - Verwendung von Algorithmen zur Berechnung der benötigten Informationen.
 
-**7. Zeitliche Anforderungen:**
+7. **Zeitliche Anforderungen:**
      - Die Entwicklung der App sollte innerhalb des vorgegebenen Zeitrahmens abgeschlossen sein.
