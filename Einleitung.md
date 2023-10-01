@@ -1,0 +1,7 @@
+Welcome to the Bienenweidenrechner-App wiki!
+
+In Anlehnung an das Modul 'Projekt II Entwicklung' innerhalb der Spezialisierung Human-Computer Interaction (HCI) und unter Berücksichtigung des vorangegangenen Moduls 'Projekt I Vision und Konzept', das sich mit dem Thema 'Blühstreifenrechner als Lösungsansatz gegen das Aussterben von Bienen' befasste, wurde die Blühstreifenrechner-App entwickelt. Diese App wurde gezielt konzipiert, um die Anlage von Bienenweiden zu unterstützen und dabei die Bedürfnisse von Bienen und anderen Bestäubern in den Mittelpunkt zu stellen.
+
+Die Blühstreifenrechner-App ermöglicht Benutzern die Eingabe verschiedener Informationen, wie beispielsweise die Aussaatfläche, die gewünschte Pflanzenart und CO2-Emissionen. Basierend auf diesen Eingaben kann die App umfassende Informationen zur Gestaltung von Bienenweiden bereitstellen. Sie berücksichtigt sowohl einzelne Pflanzenarten als auch mehrere, unter Berücksichtigung ihrer jeweiligen Eigenschaften, und präsentiert alle Ergebnisse übersichtlich."
+
+Diese Version behält die wesentlichen Informationen bei und sorgt gleichzeitig für eine präzisere Formulierung
