@@ -3,7 +3,9 @@
 * **Hauptziel**: Entwicklung einer benutzerfreundlichen mobilen Anwendung zur Unterstützung der Anlage von Bienenweiden, um das Aussterben von Bienen zu bekämpfen.
 
 * Nebenziele:
-* * Bereitstellung von Informationen zur Anbauperiode von Pflanzen.
+
+***
+ Bereitstellung von Informationen zur Anbauperiode von Pflanzen.
 * * Berechnung der benötigten Saatgutmenge.
 * * Berücksichtigung von CO2-Emissionsdaten.
 * * Berechnung des Zeitraums, in dem Bienenweiden blühen.
