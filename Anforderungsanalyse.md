@@ -8,7 +8,7 @@
      - Berücksichtigung von CO2-Emissionsdaten.
      - Berechnung des Zeitraums, in dem Bienenweiden blühen.
      - Ermittlung der Bienenernährung in Quadratmetern pro Tag und während der Vegetationszeit.
-     - Aufzeigen des positiven CO2-Beitrags zum Stadtklima.
+      - Aufzeigen des positiven CO2-Beitrags zum Stadtklima.
 
 
 
