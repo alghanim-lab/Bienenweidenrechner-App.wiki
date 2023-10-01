@@ -1,8 +1,8 @@
-1. Zielsetzung:
+1. **Zielsetzung**:
 
    - **Hauptziel**: Entwicklung einer benutzerfreundlichen mobilen Anwendung zur Unterstützung der Anlage von Bienenweiden, um das Aussterben von Bienen zu bekämpfen.
 
-   - Nebenziele:
+   - **Nebenziele**:
      - Bereitstellung von Informationen zur Anbauperiode von Pflanzen.
      - Berechnung der benötigten Saatgutmenge.
      - Berücksichtigung von CO2-Emissionsdaten.
@@ -12,12 +12,12 @@
 
 
 
-2. Benutzeranforderungen:
+2. **Benutzeranforderungen**:
 
-* Die App soll einfach zu bedienen sein und eine intuitive Benutzeroberfläche bieten.
-* Benutzer müssen in der Lage sein, Informationen zur Aussaatfläche, zur gewünschten Pflanzenart und zu CO2-Emissionen einzugeben.
-* Die App sollte die Möglichkeit bieten, sowohl einzelne Pflanzenarten als auch Kombinationen mehrerer Pflanzenarten zu berücksichtigen.
-* Die berechneten Ergebnisse müssen klar und verständlich präsentiert werden.
+     - Die App soll einfach zu bedienen sein und eine intuitive Benutzeroberfläche bieten.
+     - Benutzer müssen in der Lage sein, Informationen zur Aussaatfläche, zur gewünschten Pflanzenart und zu CO2-Emissionen einzugeben.
+     - Die App sollte die Möglichkeit bieten, sowohl einzelne Pflanzenarten als auch Kombinationen mehrerer Pflanzenarten zu berücksichtigen.
+     - Die berechneten Ergebnisse müssen klar und verständlich präsentiert werden.
 
 3. Funktionale Anforderungen:
 
