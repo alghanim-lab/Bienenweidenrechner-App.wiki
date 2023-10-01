@@ -1,8 +1,8 @@
 1. Zielsetzung:
 
--**Hauptziel**: Entwicklung einer benutzerfreundlichen mobilen Anwendung zur Unterstützung der Anlage von Bienenweiden, um das Aussterben von Bienen zu bekämpfen.
+- **Hauptziel**: Entwicklung einer benutzerfreundlichen mobilen Anwendung zur Unterstützung der Anlage von Bienenweiden, um das Aussterben von Bienen zu bekämpfen.
 
--Nebenziele:
+- Nebenziele:
  -- First nested list item
  -- Bereitstellung von Informationen zur Anbauperiode von Pflanzen.
  -- Berechnung der benötigten Saatgutmenge.
