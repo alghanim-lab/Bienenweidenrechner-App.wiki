@@ -19,7 +19,7 @@
      - Die App sollte die Möglichkeit bieten, sowohl einzelne Pflanzenarten als auch Kombinationen mehrerer Pflanzenarten zu berücksichtigen.
      - Die berechneten Ergebnisse müssen klar und verständlich präsentiert werden.
 
-3.**Funktionale Anforderungen:**
+3. **Funktionale Anforderungen:**
 
     - Eingabe der Aussaatfläche in Quadratmetern.
     - Auswahl der gewünschten Pflanzenart(en).
