@@ -1,2 +1,2 @@
-<a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Anforderungsanalyse" title="Next Page">
+<p><a href="https://www.w3schools.com/">Visit W3Schools.com!</a></p>
 
