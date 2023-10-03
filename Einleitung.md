@@ -5,7 +5,7 @@ In Anlehnung an das Modul 'Projekt II Entwicklung' innerhalb der Spezialisierung
 Die Blühstreifenrechner-App ermöglicht Benutzern die Eingabe verschiedener Informationen, wie beispielsweise die Aussaatfläche, die gewünschte Pflanzenart und CO2-Emissionen. Basierend auf diesen Eingaben kann die App umfassende Informationen zur Gestaltung von Bienenweiden bereitstellen. Sie berücksichtigt sowohl einzelne Pflanzenarten als auch mehrere, unter Berücksichtigung ihrer jeweiligen Eigenschaften, und präsentiert alle Ergebnisse übersichtlich.
 
 <div style="text-align: center;">
-  <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home" style="display: block; margin: 10 auto;">Homepage</a>
+  <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home" style="display: block; margin: 10;">Homepage</a>
   <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Begr%C3%BCndung" title="Begründung" style="display: block; text-align: right;">Nächste Seite</a>
 </div>
 
