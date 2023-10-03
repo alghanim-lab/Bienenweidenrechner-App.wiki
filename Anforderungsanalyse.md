@@ -50,3 +50,17 @@
 
 7. **Zeitliche Anforderungen:**
      - Die Entwicklung der App sollte innerhalb des vorgegebenen Zeitrahmens abgeschlossen sein.
+
+<table align="center" style="width: 100%; border-collapse: collapse;">
+  <tr>
+    <td style="width: 200%; border: 0;">
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Begr%C3%BCndung" title="Begründung">Vorherige Seite</a>
+    </td>
+    <td style="text-align: center; border: 0;">
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home">Homepage</a>
+    </td>
+    <td style="text-align: right; border: 0;">
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Entwurfsphase" title="Entwurfsphase">Nächste Seite</a>
+    </td>
+  </tr>
+</table>
