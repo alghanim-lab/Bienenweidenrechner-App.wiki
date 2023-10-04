@@ -23,7 +23,7 @@ Die Implementierungsphase war entscheidend für den Erfolg der Blühstreifenrech
       <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home">Homepage</a>
     </td>
     <td style="text-align: right; border: 0;">
-      <a href="" title="Funktionen und Benutzeroberfläche">Nächste Seite</a>
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Funktionsweise-der-App" title="Funktionen und Benutzeroberfläche">Nächste Seite</a>
     </td>
   </tr>
 </table>
