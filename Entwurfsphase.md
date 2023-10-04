@@ -23,7 +23,7 @@ Insgesamt war die Entwurfsphase von entscheidender Bedeutung für den Erfolg der
       <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home">Homepage</a>
     </td>
     <td style="text-align: right; border: 0;">
-      <a href="" title="Implementierung">Nächste Seite</a>
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Implementierung" title="Implementierung">Nächste Seite</a>
     </td>
   </tr>
 </table>
