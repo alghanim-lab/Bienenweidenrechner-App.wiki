@@ -24,6 +24,6 @@ Neue Pflanzenarten können vom Benutzer hinzugefügt werden, wenn sie noch nicht
 
 | 1 | 2| 3|
 |:---:|:---:|:---:|
-| <img height="260" width="400" alt="Benuzeroberfläche" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs1.png"><br> | <img height="260" width="400" alt="Löschen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsl.png"><br>  | <img height="260" width="400" alt="Ergebnisse" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs2.png"><br> |
+| <img height="650" width="400" alt="Benuzeroberfläche" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs1.png"><br> | <img height="650" width="400" alt="Löschen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsl.png"><br>  | <img height="650" width="400" alt="Ergebnisse" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs2.png"><br> |
 
 
