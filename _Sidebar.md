@@ -6,4 +6,5 @@
 * [Anforderungsanalyse](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Anforderungsanalyse)
 * [Entwurfsphase](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Entwurfsphase)
 * [Implementierung](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Implementierung)
+* [Funktionsweise-der-App](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Funktionsweise-der-App)
 
