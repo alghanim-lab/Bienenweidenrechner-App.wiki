@@ -40,7 +40,7 @@
      - Die App sollte ansprechend gestaltet sein, um die Benutzererfahrung zu optimieren.
 
 5. **Technische Anforderungen:**
-     - Die Anwendung sollte in[React Native](https://react.dev/) [Expo](https://expo.dev/) entwickelt werden.
+     - Die Anwendung sollte in [React Native](https://react.dev/) [Expo](https://expo.dev/) entwickelt werden.
      - Die App muss Datenbankfunktionalität für die Speicherung von Benutzereingaben und Berechnungen bieten.
 
 6. **Entwurfsentscheidungen:**
