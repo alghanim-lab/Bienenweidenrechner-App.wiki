@@ -10,7 +10,7 @@ Die Implementierung der Blühstreifenrechner-App erfolgte in verschiedenen Schri
 
 **Testing**: Während der Implementierung wurden umfangreiche End-to-End-Tests (E2E-Tests) entwickelt und durchgeführt, um sicherzustellen, dass die App reibungslos funktioniert und den Anforderungen entspricht. Diese Tests deckten verschiedene Szenarien ab und trugen dazu bei, Fehler frühzeitig zu erkennen und zu beheben.
 
-**Versionierung und Deployment**: Für die Versionierung und das Deployment der App wurde [https://docs.expo.dev/build/introduction/](EAS Build)  verwendet, das zu Expo gehört. Dies ermöglichte die einfache Bereitstellung der App auf verschiedenen Plattformen, ohne aufwändige Konfigurationen durchführen zu müssen.
+**Versionierung und Deployment**: Für die Versionierung und das Deployment der App wurde [EAS Build](https://docs.expo.dev/build/introduction/) verwendet, das zu Expo gehört. Dies ermöglichte die einfache Bereitstellung der App auf verschiedenen Plattformen, ohne aufwändige Konfigurationen durchführen zu müssen.
 
 Die Implementierungsphase war entscheidend für den Erfolg der Blühstreifenrechner-App. Durch die sorgfältige Umsetzung der geplanten Architektur und die Nutzung geeigneter Technologien konnte eine leistungsfähige und benutzerfreundliche Anwendung entwickelt werden
 
