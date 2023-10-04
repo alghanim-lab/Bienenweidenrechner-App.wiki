@@ -5,26 +5,23 @@ React Native Expo bietet eine effiziente Möglichkeit, plattformübergreifende A
 ## App
 Die bereits bestehende App-Komponente nimmt eine zentrale Stellung in der React-Anwendung ein. Sie dient als Ausgangspunkt und Hauptkomponente, von der aus die gesamte Anwendung gesteuert wird. Hier wird die Komponente BlühstreifenrechnerApp gerendert.
 
-***
 
 ## BlühstreifenrechnerApp
 In der BlühstreifenrechnerApp werden die benötigten Daten vom Benutzer eingegeben, nämlich die Ausstattung in Quadratmetern, die gewünschte Pflanzenart und die CO2-Emissionen in Millionen Tonnen. Sobald die Daten eingegeben sind, wird der Benutzer aufgefordert, auf den "Speichern"-Button zu klicken, um die eingegebenen Daten zu speichern. Dieser Schritt kann mehrmals wiederholt werden, wenn der Benutzer mehrere Pflanzenarten mit unterschiedlichen Angaben berechnen möchte. Um eine vorhandene Pflanzenart zu löschen, kann der Benutzer auf das entsprechende Symbol klicken und dann auf die Alert-Meldung reagieren, um den Vorgang zu bestätigen.
 
-***
 
 ## ViewModal
 
 Wenn auf "Berechnen" geklickt wird, erfolgt die Berechnung der App anhand der eingegebenen Parameter, und das Ergebnis wird in Form eines Arrays an ViewModal übergeben, um die Ergebnisse anzuzeigen. Diese Ergebnisse umfassen die benötigte Saatgutmenge, den Aussaattermin, die Vegetationszeit, den Gesamtzeitraum, die Bienenernährung in Quadratmetern pro Tag und während der Vegetationszeit, die CO2-Bindung und den positiven CO2-Beitrag zum Stadtklima.
 
-***
 
 ## NeuePlanzenart
 
 Neue Pflanzenarten können vom Benutzer hinzugefügt werden, wenn sie noch nicht in der Datenbank vorhanden sind. Dies erfolgt durch Klicken auf das entsprechende Symbol und das Eingeben der neuen Daten. Sobald der Benutzer auf "Speichern" klickt, wird die neue Pflanzenart mithilfe der Komponente NeuePlanzenart in der Datenbank angelegt.
 
-| 1 | 2| 3| 4|
+| Benutzeroberfläche | Pflanze entfernen | Ergebnisse darstellen| Pflanze anlegen|
 |:---:|:---:|:---:|:---:|
-| <img height="500" width="350" alt="Benuzeroberfläche" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs1.png"><br> | <img height="500" width="350" alt="Löschen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsl.png"><br>  | <img height="500" width="350" alt="Ergebnisse" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs2.png"><br> |<img height="500" width="350" alt="Addieren" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsa.png"><br> |
+| <img height="500" width="330" alt="Benuzeroberfläche" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs1.png"><br> | <img height="500" width="330" alt="Löschen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsl.png"><br>  | <img height="500" width="330" alt="Ergebnisse" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs2.png"><br> |<img height="500" width="330" alt="Addieren" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsa.png"><br> |
 
 
 
