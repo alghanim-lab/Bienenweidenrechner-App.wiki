@@ -21,7 +21,7 @@ Neue Pflanzenarten können vom Benutzer hinzugefügt werden, wenn sie noch nicht
 
 | Benutzeroberfläche | Pflanze entfernen | Ergebnisse darstellen| Pflanze anlegen|
 |:---:|:---:|:---:|:---:|
-| <img height="500" width="330" alt="Benuzeroberfläche" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs1.png"><br> | <img height="500" width="330" alt="Löschen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsl.png"><br>  | <img height="500" width="330" alt="Ergebnisse" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs2.png"><br> |<img height="500" width="330" alt="Addieren" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsa.png"><br> |
+| <img height="500" width="370" alt="Benuzeroberfläche" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs1.png"><br> | <img height="500" width="370" alt="Löschen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsl.png"><br>  | <img height="500" width="370" alt="Ergebnisse" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs2.png"><br> |<img height="500" width="370" alt="Addieren" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsa.png"><br> |
 
 
 
