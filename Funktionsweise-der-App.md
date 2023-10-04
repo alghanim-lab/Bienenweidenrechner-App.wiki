@@ -22,8 +22,9 @@ Wenn auf "Berechnen" geklickt wird, erfolgt die Berechnung der App anhand der ei
 
 Neue Pflanzenarten können vom Benutzer hinzugefügt werden, wenn sie noch nicht in der Datenbank vorhanden sind. Dies erfolgt durch Klicken auf das entsprechende Symbol und das Eingeben der neuen Daten. Sobald der Benutzer auf "Speichern" klickt, wird die neue Pflanzenart mithilfe der Komponente NeuePlanzenart in der Datenbank angelegt.
 
-| 1 | 2| 3|
-|:---:|:---:|:---:|
-| <img height="600" width="400" alt="Benuzeroberfläche" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs1.png"><br> | <img height="600" width="400" alt="Löschen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsl.png"><br>  | <img height="600" width="400" alt="Ergebnisse" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs2.png"><br> |
+| 1 | 2| 3| 4|
+|:---:|:---:|:---:|:---:|
+| <img height="600" width="400" alt="Benuzeroberfläche" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs1.png"><br> | <img height="600" width="400" alt="Löschen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsl.png"><br>  | <img height="600" width="400" alt="Ergebnisse" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bs2.png"><br> |<img height="600" width="400" alt="Addieren" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/bsa.png"><br> |
+
 
 
