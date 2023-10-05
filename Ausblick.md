@@ -9,12 +9,12 @@ Abschließend werden, basierend auf den Ergebnissen, mögliche weitere Maßnahme
 <table align="center" style="width: 100%; border-collapse: collapse;">
   <tr>
     <td style="width: 200%; border: 0;">
-      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Abw%C3%A4gung/" title="Abwägung">Vorherige Seite</a>
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Fazit" title="Fazit">Vorherige Seite</a>
     </td>
     <td style="text-align: center; border: 0;">
       <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home">Homepage</a>
     </td>
     <td style="text-align: right; border: 0;">
-      <a href="" title="Entwurfsphase">Nächste Seite</a>
+      <a href="" title="Quellenverzeichnis">Letze</a>
     </td>
   </tr>
