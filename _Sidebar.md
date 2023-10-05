@@ -8,4 +8,6 @@
 * [Implementierung](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Implementierung)
 * [Funktionsweise der App](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Funktionsweise-der-App)
 * [Testphase](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Testphase)
+* [Abwägung](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Abw%C3%A4gung)
+
 
