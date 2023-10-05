@@ -31,3 +31,17 @@ Neue Pflanzenarten können vom Benutzer hinzugefügt werden, wenn sie noch nicht
 
 
 
+<table align="center" style="width: 100%; border-collapse: collapse;">
+  <tr>
+    <td style="width: 200%; border: 0;">
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Implementierung" title="Implementierung">Vorherige Seite</a>
+    </td>
+    <td style="text-align: center; border: 0;">
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home">Homepage</a>
+    </td>
+    <td style="text-align: right; border: 0;">
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Testphase" title="Testphase">Nächste Seite</a>
+    </td>
+  </tr>
+</table>
+
