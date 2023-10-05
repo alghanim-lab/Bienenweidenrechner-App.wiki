@@ -30,7 +30,7 @@ Detox ermöglichte die Automatisierung dieser Tests, wodurch Fehler frühzeitig 
       <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home">Homepage</a>
     </td>
     <td style="text-align: right; border: 0;">
-      <a href="" title="Entwurfsphase">Nächste Seite</a>
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Abw%C3%A4gung" title="Abwägung">Nächste Seite</a>
     </td>
   </tr>
 </table>
