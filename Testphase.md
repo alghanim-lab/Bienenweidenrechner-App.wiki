@@ -2,7 +2,7 @@ In der Testphase wurde die Blühstreifenrechner-App mithilfe von End-to-End (E2E
 
 Vor jedem einzelnen Testfall wurde die App gestartet, und vor der Ausführung jedes Tests wurde die React Native-Anwendung zurückgesetzt, um sicherzustellen, dass die Tests in einer sauberen Umgebung durchgeführt werden.
 
-## Berechnung der Bienenweide 
+### Berechnung der Bienenweide 
 In diesem Testfall wurde überprüft, ob die App die Berechnung der Bienenweide korrekt durchführt. Hierbei wurde die Aussaatfläche, die gewünschte Pflanzenart und die CO2-Emissionen eingegeben. Nach dem Tippen auf die Schaltfläche "Berechnen" wurde erwartet, dass die App die Berechnung entsprechend durchführt.
 
 ### Anzeigen von Ergebnissen nach dem Tippen auf "Berechnen"
