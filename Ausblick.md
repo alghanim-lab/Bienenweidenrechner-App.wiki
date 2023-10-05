@@ -15,6 +15,6 @@ Abschließend werden, basierend auf den Ergebnissen, mögliche weitere Maßnahme
       <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home">Homepage</a>
     </td>
     <td style="text-align: right; border: 0;">
-      <a href="" title="Quellenverzeichnis">Letze</a>
+      <a href="" title="Quellenverzeichnis">Nächste Seite</a>
     </td>
   </tr>
