@@ -18,5 +18,4 @@ userfiles/Bienen_Bestaeubung/Bestaubungshandbuch01_Mandl_2012.pdf
 ***
 [8] F.A. LARSEN, H. MCDONALD, A. LÓRÁNT, L. DUIN, S.P ANDERSEN,
 G. COSTA, and H. BRADLEY. Carbon farming making agriculture fit for 2030,
-2021. https://www.europarl.europa.eu/RegData/etudes/STUD/2021/695482/
-IPOL_STU(2021)695482_EN.pdf 
+2021. https://www.europarl.europa.eu/RegData/etudes/STUD/2021/695482/IPOL_STU(2021)695482_EN.pdf 
