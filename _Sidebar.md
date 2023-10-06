@@ -11,4 +11,6 @@
 * [Abwägung](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Abw%C3%A4gung)
 * [Fazit](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Fazit)
 * [Ausblick](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Ausblick)
+* [Quellen](https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Quellen)
+
 
