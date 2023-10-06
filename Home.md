@@ -6,4 +6,4 @@ Die Blühstreifenrechner-App ermöglicht Benutzern die Eingabe verschiedener Inf
 
 
 
-<p align="right"><a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Einleitung" title="Einleitung">Next Page</a></p>
+<p align="right"><a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Einleitung" title="Einleitung">Losgehen >> </a></p>
