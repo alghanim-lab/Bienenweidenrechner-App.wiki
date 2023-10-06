@@ -13,8 +13,7 @@
 [6] Harbo, L. S., Schulz, G., Heinemann, H., Dechow, R., & Poeplau, C. (2022). Flower strips as a carbon sequestration measure in temperate croplands. Plant and Soil, 482(1–2), 647–663. https://doi.org/10.1007/s11104-022-05718-5
 ***
 [7] Mandl Dr.Stefan. Bestäubungshandbuch für Gärtner, Landwirte und Imker. an
-der Universität fÜr Bodenkultur Wien, 2011. https://deutscherimkerbund.de/
-userfiles/Bienen_Bestaeubung/Bestaubungshandbuch01_Mandl_2012.pdf
+der Universität fÜr Bodenkultur Wien, 2011. https://deutscherimkerbund.de/userfiles/Bienen_Bestaeubung/Bestaubungshandbuch01_Mandl_2012.pdf
 ***
 [8] F.A. LARSEN, H. MCDONALD, A. LÓRÁNT, L. DUIN, S.P ANDERSEN,
 G. COSTA, and H. BRADLEY. Carbon farming making agriculture fit for 2030,
