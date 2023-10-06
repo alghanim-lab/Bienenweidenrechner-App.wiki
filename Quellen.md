@@ -1,0 +1,1 @@
+[1] Die 55 wichtigsten  Blühstreifenpflanzen. (2023). _FiBL_, https://www.fibl.org/.
