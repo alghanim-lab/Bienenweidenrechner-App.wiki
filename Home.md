@@ -2,7 +2,7 @@
 
 
 <p align="center">
-<img height="400" width="400"alt="Blühstreifen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/Bienenweiden.jpeg"><br>
+<img height="400" width="500"alt="Blühstreifen" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/Bienenweiden.jpeg"><br>
 </p>
 
 
