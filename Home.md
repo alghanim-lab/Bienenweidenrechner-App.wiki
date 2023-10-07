@@ -2,7 +2,7 @@
 
 
 <p align="center">
-<img height="400" width="600"alt="cover.png" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/cover.png"><br>
+<img height="500" width="700"alt="cover.png" src="https://github.com/alghanim-lab/Bienenweidenrechner-App/blob/main/img/cover.png"><br>
 </p>
 
 
