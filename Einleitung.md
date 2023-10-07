@@ -7,7 +7,7 @@ Die Blühstreifenrechner-App ermöglicht Benutzern die Eingabe verschiedener Inf
 
 <table align="center" style="width: 100%; border-collapse: collapse;">
   <tr>
-    <td style="width: 200%; border: 0;">&#160 &#160 &#160 &#160 &#160 &#160</td> <!-- Leere Spalte -->
+    <!--<td style="width: 200%; border: 0;">&#160 &#160 &#160 &#160 &#160 &#160</td> <!-- Leere Spalte --> -->
     <td style="text-align: center; border: 0;">
       <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home">Homepage</a>
     </td>
