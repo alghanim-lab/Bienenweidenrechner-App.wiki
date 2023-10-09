@@ -1,4 +1,6 @@
+<p align="center">
 # Welcome to the Bienenweidenrechner-App wiki!
+</p>
 
 
 <p align="center">
