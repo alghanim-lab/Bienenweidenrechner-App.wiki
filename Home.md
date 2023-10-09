@@ -8,9 +8,6 @@
 </p>
 
 <p>
-
 <h2 align="right"><a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Einleitung" title="Einleitung">Losgehen >> </a>
 </h2>
-
-
 </p>
