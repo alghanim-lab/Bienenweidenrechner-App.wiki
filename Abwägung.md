@@ -24,6 +24,6 @@ Die Blühstreifenrechner-App bietet Raum für zukünftige Verbesserungen und Erw
       <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki" title="Home">Homepage</a>
     </td>
     <td style="text-align: right; border: 0;">
-      <a href="" title="Entwurfsphase">Nächste Seite</a>
+      <a href="https://github.com/alghanim-lab/Bienenweidenrechner-App/wiki/Fazit" title="Fazit">Nächste Seite</a>
     </td>
   </tr>
